@@ -1,0 +1,8 @@
+{
+  "smtp_host": "smtp.163.com",
+  "smtp_port": 465,
+  "smtp_user": "aurisearch@163.com",
+  "smtp_password": "请填写163邮箱SMTP授权码（非登录密码）",
+  "mail_from": "aurisearch@163.com",
+  "use_ssl": true
+}

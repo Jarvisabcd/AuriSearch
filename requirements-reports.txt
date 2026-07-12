@@ -1,0 +1,2 @@
+# AuriSearch 技术报告 PDF 导出（在 research_env 中安装）
+fpdf2>=2.7.0

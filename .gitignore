@@ -1,0 +1,16 @@
+# 邮件 SMTP 授权码（勿提交）
+mail_config.json
+
+# 用户与认证数据
+mof_auth.db
+
+# 用户工作区
+user_data/
+
+# OpenAlex + MinerU 提取的论文图片（standalone 模式）
+paper_figures/
+
+# Python
+__pycache__/
+*.pyc
+.env
